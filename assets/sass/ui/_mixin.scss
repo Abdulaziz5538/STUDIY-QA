@@ -1,0 +1,27 @@
+@mixin title($color, $weight) {
+    font-size: 223px;
+    font-weight: $weight;
+    color: $color;
+}
+
+@mixin sectiontitle($color, $weight) {
+    font-size: 75px;
+    font-weight: $weight;
+    color: $color;
+}
+
+
+@mixin text($color, $weight) {
+    font-size: 18px;
+    font-weight: $weight;
+    color: $color;
+}
+
+@mixin button($bg-color, $padding, $border-radius) {
+    background-color: $bg-color;
+    padding: $padding calc($padding * 2);
+    border-radius: $border-radius;
+    border: none;
+    cursor: pointer;
+}
+

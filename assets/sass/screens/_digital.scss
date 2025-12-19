@@ -1,0 +1,45 @@
+.digital{
+    padding: 50px 0;
+    &__content{
+        display: flex;
+        align-items: center;
+        gap: 46px;
+        &__right{
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+            align-items: flex-start;
+            .title{
+                color: black;
+                font-size: 40px;
+                width: 75%;
+                span{
+                    color: #0296F0;
+                }
+            }
+            .list{
+                display: flex;
+                flex-direction: column;
+                gap: 35px;
+                &__text{
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    font-size: 17px;
+                    font-weight: 500;
+                    a{
+                        color: blue;
+
+                    }
+                }
+            }
+            .btn{
+                padding: 15px 35px;
+                font-size: 17px;
+                color: white;
+                background-color: #0296F0;
+                border-radius: 5px;
+            }
+        }
+    }
+}

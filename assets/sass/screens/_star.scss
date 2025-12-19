@@ -1,0 +1,29 @@
+.star{
+    padding: 50px 0;
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 66px;
+        &__info{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 22px;
+            .title{
+                font-size: 40px;
+                color: #333333;
+                text-align: center;
+            }
+            .img{
+                width: 55px;
+                margin-left: 640px;
+            }
+        }
+        &__list{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+    }
+}

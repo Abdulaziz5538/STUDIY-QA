@@ -1,0 +1,49 @@
+.group{
+    padding: 50px 0;
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 90px;
+        &__title{
+            color: #333333;
+            font-size: 40px;
+            font-weight: 700;
+            text-align: center;
+            span{
+                color: #ADFF44;
+            }
+        }
+        &__wrap{
+            display: flex;
+            align-items: center;
+            gap: 200px;
+            justify-content: center;
+            .list{
+                display: flex;
+                flex-direction: column;
+                gap: 56px;
+                &__cart{
+                    display: flex;
+                    align-items: center;
+                    gap: 35px;
+                    &__ul{
+                        display: flex;
+                        flex-direction: column;
+                        gap: 21px;
+                        .title{
+                            font-size: 22px;
+                            color: #4A4A4A;
+                            width: 70%;
+
+                        }
+                        .text{
+                            font-size: 17px;
+                            color: #4A4A4A;
+                            width: 70%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

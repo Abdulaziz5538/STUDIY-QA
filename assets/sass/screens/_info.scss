@@ -1,0 +1,27 @@
+.info{
+    background-color: #FBFBFB;
+    padding: 50px 0;
+    &__content{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        &__title{
+            font-size: 40px;
+            font-weight: 700;
+            color: #333333;
+            width: 70%;
+            span{
+                color: #83EA00;
+            }
+        }
+        &__bolt{
+            color: #4A4A4A;
+            font-size: 22px;
+        }
+        &__text{
+            font-size: 17px;
+            color: #4A4A4A;
+            width: 60%;
+        }
+    }
+}
